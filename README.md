@@ -26,3 +26,5 @@ Pedir al agente que escriba o revise un documento en español, y aplicará las r
 
 - `SKILL.md` — las instrucciones del skill y la lista de verificación de cumplimiento.
 - `STYLE_PROFILE.md` — el perfil de escritura: conectores, plantillas fraseológicas, convenciones LaTeX.
+
+`STYLE_PROFILE.md` se puede personalizar según los trabajos escritos del usuario. Al reemplazar los ejemplos y patrones por los propios del usuario, el asistente se ajusta con mayor precisión a su estilo de escritura.

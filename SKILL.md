@@ -1,5 +1,5 @@
 ---
-name: engineering-writing-coach
+name: asistente-escritura-ingenieria
 description: Usar al escribir o revisar documentos de ingeniería en español (tesis, informes técnicos, papers, memorandos). Aplica estilo académico en español: voz impersonal, oraciones cortas, una oración por línea en fuentes LaTeX, cifras precisas y anti-AI-isms. Se activa con: escribir, revisar, corregir, mejorar estilo, auditar texto, write, revise, review, edit, check grammar, improve style, audit AI tells, o cualquier modificación a archivos .tex.
 version: 1.0.0
 ---

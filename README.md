@@ -15,7 +15,7 @@ Aplica un estilo académico en español consistente para la escritura de ingenie
 ## Instalación
 
 ```bash
-npx skills add <your-username>/engineering-writing-coach
+npx skills add <your-username>/asistente-escritura-ingenieria
 ```
 
 ## Uso
